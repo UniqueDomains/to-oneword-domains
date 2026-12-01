@@ -4,9 +4,9 @@
 
 1,000 real .to one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [72,448 names on .to](https://unique.domains/tld/to); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [74,079 names on .to](https://unique.domains/tld/to); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-61,802 one-word .to names are free to register today. Cheapest first year $20.70 at Spaceship, renewal $20.70 there. 65 .to sales in the last 12 months, median $305.
+63,091 one-word .to names are free to register today. Cheapest first year $20.70 at Spaceship, renewal $20.70 there. 65 .to sales in the last 12 months, median $305.
 
 Live page: [unique.domains/tld/to](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=top_tld_page)
 
@@ -45,13 +45,13 @@ The first 20 rows of the file, in the file's order.
 | reaped.to      | available | $60            | $60           | medium         | low    | 6      |
 | cryptology.to  | available | $20.70         | $20.70        | high           | medium | 10     |
 | surprised.to   | available | $20.70         | $20.70        | high           | low    | 9      |
+| ofsp.to        | available | $64.99         | $64.99        | high           | low    | 4      |
 | stools.to      | available | $64.99         | $64.99        | medium         | low    | 6      |
 | atheist.to     | available | $64.99         | $64.99        | high           | low    | 7      |
+| paradize.to    | available | $20.70         | $20.70        | high           | low    | 8      |
 | synopsis.to    | available | $60            | $60           | high           | low    | 8      |
 | spaced.to      | available | $39.98         | $39.98        | high           | low    | 6      |
 | copter.to      | available | $20.70         | $20.70        | high           | medium | 6      |
-| provably.to    | available | $39.98         | $39.98        | medium         | low    | 8      |
-| dinette.to     | available | $20.70         | $20.70        | high           | low    | 7      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 32,388 names in the live list today.
+- The files hold 1,000 rows of the 35,163 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
