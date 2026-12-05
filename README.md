@@ -1,18 +1,26 @@
-# Available .TO One-Word Domains
+# 75,115 Available One-Word .to Domains
 
-**Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=top_home).
+75,115 one-word .to names are free to register today. Cheapest first year $20.70 at Spaceship, renewal $20.70 there. 65 .to sales in the last 12 months, median $305.
 
-1,000 real .to one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
+This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-Each word exists once on each ending. Unique.domains tracks [85,727 names on .to](https://unique.domains/tld/to); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+**[See all 75,115 names at unique.domains/tld/to](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/to-oneword-domains/stargazers)
 
-73,448 one-word .to names are free to register today. Cheapest first year $20.70 at Spaceship, renewal $20.70 there. 65 .to sales in the last 12 months, median $305.
+**How many one-word .to domains are still available?**
 
-Live page: [unique.domains/tld/to](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=top_tld_page)
+75,115 of the 87,458 .to names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
-<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
+**How much does a .to domain cost?**
+
+Spaceship is the cheapest first year today at $20.70, and renews at $20.70.
+
+**What do .to domains sell for?**
+
+65 .to sales in the last 12 months, median $305.
 
 ## Download
+
+<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
 
 - [to.csv](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.csv), 1,000 rows
 - [to.json](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.json), 1,000 rows
@@ -24,34 +32,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/to-oneword-dom
 print(df.head())
 ```
 
-Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains-by-ending"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain         | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| -------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| fatefulness.to | available | $51.80         | $51.80        | high           | low    | 11     |
-| allergist.to   | available | $60            | $60           | high           | low    | 9      |
-| porgy.to       | available | $20.70         | $20.70        | high           | low    | 5      |
-| topographic.to | available | $64.99         | $64.99        | medium         | low    | 11     |
-| reregister.to  | available | $64.99         | $64.99        | high           | low    | 10     |
-| trousers.to    | available | $64.99         | $64.99        | high           | low    | 8      |
-| cto.to         | resell    | —              | —             | high           | low    | 3      |
-| windowsill.to  | available | $39.98         | $39.98        | high           | low    | 10     |
-| pours.to       | available | $39.98         | $39.98        | medium         | low    | 5      |
-| telenovela.to  | available | $64.99         | $64.99        | high           | low    | 10     |
-| isothermal.to  | available | $64.99         | $64.99        | high           | low    | 10     |
-| diasporan.to   | available | $64.99         | $64.99        | high           | low    | 9      |
-| tafsir.to      | available | $39.98         | $39.98        | high           | low    | 6      |
-| fishburger.to  | available | $60            | $60           | high           | low    | 10     |
-| reaped.to      | available | $60            | $60           | medium         | low    | 6      |
-| matman.to      | available | $39.98         | $39.98        | high           | low    | 6      |
-| cryptology.to  | available | $20.70         | $20.70        | high           | medium | 10     |
-| surprised.to   | available | $20.70         | $20.70        | high           | low    | 9      |
-| ofsp.to        | available | $64.99         | $64.99        | high           | low    | 4      |
-| stools.to      | available | $64.99         | $64.99        | medium         | low    | 6      |
+| domain           | status    | purchase_price | renewal_price | demand | length |
+| ---------------- | --------- | -------------- | ------------- | ------ | ------ |
+| aae.to           | available | $20.70         | $20.70        | low    | 3      |
+| abas.to          | available | $20.70         | $20.70        | low    | 4      |
+| abbreviator.to   | available | $39.98         | $39.98        | low    | 11     |
+| acceleron.to     | available | $39.98         | $39.98        | low    | 9      |
+| accidental.to    | available | $64.99         | $64.99        | medium | 10     |
+| accreditation.to | available | $20.70         | $20.70        | low    | 13     |
+| acidic.to        | available | $60            | $60           | low    | 6      |
+| acies.to         | available | $20.70         | $20.70        | low    | 5      |
+| acquainted.to    | available | $60            | $60           | low    | 10     |
+| acrogen.to       | available | $64.99         | $64.99        | low    | 7      |
+| actuality.to     | available | $39.98         | $39.98        | low    | 9      |
+| actuate.to       | available | $39.98         | $39.98        | low    | 7      |
+| admired.to       | available | $39.98         | $39.98        | low    | 7      |
+| adnate.to        | available | $64.99         | $64.99        | low    | 6      |
+| adults.to        | resell    | —              | —             | low    | 6      |
+| aestivate.to     | available | $20.70         | $20.70        | low    | 9      |
+| agate.to         | available | $64.99         | $64.99        | low    | 5      |
+| ageing.to        | available | $64.99         | $64.99        | low    | 6      |
+| alarm.to         | resell    | —              | —             | medium | 5      |
+| allergist.to     | available | $60            | $60           | low    | 9      |
 
 ## What is in the data
 
@@ -70,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 44,203 names in the live list today.
+- The files hold 1,000 rows of the 47,637 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
