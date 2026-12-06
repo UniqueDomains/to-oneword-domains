@@ -1,14 +1,14 @@
-# 75,115 Available One-Word .to Domains
+# 78,533 Available One-Word .to Domains
 
-75,115 one-word .to names are free to register today. Cheapest first year $20.70 at Spaceship, renewal $20.70 there. 65 .to sales in the last 12 months, median $305.
+78,533 one-word .to names are free to register today. Cheapest first year $20.70 at Spaceship, renewal $20.70 there. 66 .to sales in the last 12 months, median $305.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 75,115 names at unique.domains/tld/to](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/to-oneword-domains/stargazers)
+**[See all 78,533 names at unique.domains/tld/to](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.json) • [.com list (5,194 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/to-oneword-domains/stargazers)
 
 **How many one-word .to domains are still available?**
 
-75,115 of the 87,458 .to names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+78,533 of the 90,988 .to names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .to domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $20.70, and renews at $20.70.
 
 **What do .to domains sell for?**
 
-65 .to sales in the last 12 months, median $305.
+66 .to sales in the last 12 months, median $305.
 
 ## Download
 
@@ -43,23 +43,23 @@ The first 20 names of the file in alphabetical order.
 | aae.to           | available | $20.70         | $20.70        | low    | 3      |
 | abas.to          | available | $20.70         | $20.70        | low    | 4      |
 | abbreviator.to   | available | $39.98         | $39.98        | low    | 11     |
-| acceleron.to     | available | $39.98         | $39.98        | low    | 9      |
+| abiotically.to   | available | $39.98         | $39.98        | low    | 11     |
 | accidental.to    | available | $64.99         | $64.99        | medium | 10     |
+| acclaimer.to     | available | $20.70         | $20.70        | low    | 9      |
 | accreditation.to | available | $20.70         | $20.70        | low    | 13     |
-| acidic.to        | available | $60            | $60           | low    | 6      |
+| acesulfame.to    | available | $20.70         | $20.70        | low    | 10     |
 | acies.to         | available | $20.70         | $20.70        | low    | 5      |
-| acquainted.to    | available | $60            | $60           | low    | 10     |
 | acrogen.to       | available | $64.99         | $64.99        | low    | 7      |
 | actuality.to     | available | $39.98         | $39.98        | low    | 9      |
-| actuate.to       | available | $39.98         | $39.98        | low    | 7      |
-| admired.to       | available | $39.98         | $39.98        | low    | 7      |
+| actuate.to       | available | $60            | $60           | medium | 7      |
 | adnate.to        | available | $64.99         | $64.99        | low    | 6      |
 | adults.to        | resell    | —              | —             | low    | 6      |
-| aestivate.to     | available | $20.70         | $20.70        | low    | 9      |
 | agate.to         | available | $64.99         | $64.99        | low    | 5      |
 | ageing.to        | available | $64.99         | $64.99        | low    | 6      |
-| alarm.to         | resell    | —              | —             | medium | 5      |
 | allergist.to     | available | $60            | $60           | low    | 9      |
+| alleviate.to     | available | $51.80         | $51.80        | low    | 9      |
+| amusive.to       | available | $64.99         | $64.99        | low    | 7      |
+| animatronic.to   | available | $20.70         | $20.70        | low    | 11     |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 47,637 names in the live list today.
+- The files hold 1,000 rows of the 52,302 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
@@ -119,6 +119,7 @@ One-word domains by ending:
 - [.now](https://github.com/UniqueDomains/now-oneword-domains), [page](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=related_tld_page)
 - [.org](https://github.com/UniqueDomains/org-oneword-domains), [page](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=related_tld_page)
 - [.sh](https://github.com/UniqueDomains/sh-oneword-domains), [page](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=related_tld_page)
+- [.si](https://github.com/UniqueDomains/si-oneword-domains), [page](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=related_tld_page)
 - [.tv](https://github.com/UniqueDomains/tv-oneword-domains), [page](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=related_tld_page)
 - [.uk](https://github.com/UniqueDomains/uk-oneword-domains), [page](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=related_tld_page)
 - [.us](https://github.com/UniqueDomains/us-oneword-domains), [page](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=related_tld_page)
