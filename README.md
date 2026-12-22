@@ -1,14 +1,14 @@
-# 131,598 Available One-Word .to Domains
+# 135,217 Available One-Word .to Domains
 
-131,598 one-word .to names are free to register today. Cheapest first year $20.70 at Spaceship, renewal $20.70 there. 64 .to sales in the last 12 months, median $290.
+135,217 one-word .to names are free to register today. Cheapest first year $20.70 at Spaceship, renewal $20.70 there. 64 .to sales in the last 12 months, median $290.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 131,598 names at unique.domains/tld/to](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.json) • [.com list (15,817 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (82,493 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,304)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/to-oneword-domains/stargazers)
+**[See all 135,217 names at unique.domains/tld/to](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.json) • [.com list (16,578 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (85,198 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,824)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/to-oneword-domains/stargazers)
 
 **How many one-word .to domains are still available?**
 
-131,598 of the 145,221 .to names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+135,217 of the 148,927 .to names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .to domain cost?**
 
@@ -42,7 +42,6 @@ The first 20 names of the file in alphabetical order.
 | ---------------- | --------- | -------------- | ------------- | ------ | ------ |
 | aae.to           | available | $20.70         | $20.70        | low    | 3      |
 | abas.to          | available | $20.70         | $20.70        | low    | 4      |
-| abbreviator.to   | available | $39.98         | $39.98        | low    | 11     |
 | abiotically.to   | available | $39.98         | $39.98        | low    | 11     |
 | abiotrophy.to    | available | $20.70         | $20.70        | low    | 10     |
 | accidental.to    | available | $64.99         | $64.99        | medium | 10     |
@@ -57,6 +56,7 @@ The first 20 names of the file in alphabetical order.
 | affixhood.to     | available | $39.98         | $39.98        | low    | 9      |
 | aflouncement.to  | available | $20.70         | $20.70        | low    | 12     |
 | agate.to         | available | $20.70         | $20.70        | medium | 5      |
+| ageable.to       | available | $20.70         | $20.70        | low    | 7      |
 | ageing.to        | available | $20.70         | $20.70        | low    | 6      |
 | aglycon.to       | available | $20.70         | $20.70        | low    | 7      |
 | agritourist.to   | available | $64.99         | $64.99        | low    | 11     |
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 84,675 names in the live list.
+- The files hold 1,000 rows of the 105,763 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
