@@ -1,14 +1,14 @@
-# 147,549 Available One-Word .to Domains
+# 151,550 Available One-Word .to Domains
 
-147,549 one-word .to names are free to register today. Cheapest first year $20.70 at Spaceship, renewal $20.70 there. 63 .to sales in the last 12 months, median $305.
+151,550 one-word .to names are free to register today. Cheapest first year $20.70 at Spaceship, renewal $20.70 there. 64 .to sales in the last 12 months, median $305.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 147,549 names at unique.domains/tld/to](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.json) • [.com list (21,114 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (95,680 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,155)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/to-oneword-domains/stargazers)
+**[See all 151,550 names at unique.domains/tld/to](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.json) • [.com list (21,955 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (98,720 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,691)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/to-oneword-domains/stargazers)
 
 **How many one-word .to domains are still available?**
 
-147,549 of the 161,474 .to names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+151,550 of the 165,569 .to names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .to domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $20.70, and renews at $20.70.
 
 **What do .to domains sell for?**
 
-63 .to sales in the last 12 months, median $305.
+64 .to sales in the last 12 months, median $305.
 
 ## Download
 
@@ -46,20 +46,20 @@ The first 20 names of the file in alphabetical order.
 | abiotrophy.to    | available | $20.70         | $20.70        | low    | 10     |
 | accidental.to    | available | $64.99         | $64.99        | medium | 10     |
 | acclaimer.to     | available | $20.70         | $20.70        | low    | 9      |
+| accompanied.to   | available | $39.98         | $39.98        | low    | 11     |
 | accreditation.to | available | $20.70         | $20.70        | low    | 13     |
 | acidimetry.to    | available | $64.99         | $64.99        | low    | 10     |
+| acrophase.to     | available | $20.70         | $20.70        | low    | 9      |
 | actuate.to       | available | $60            | $60           | medium | 7      |
 | actuation.to     | available | $20.70         | $20.70        | low    | 9      |
 | adultify.to      | available | $64.99         | $64.99        | low    | 8      |
 | aedicule.to      | available | $20.70         | $20.70        | low    | 8      |
 | aerobeacon.to    | available | $39.98         | $39.98        | low    | 10     |
 | aflouncement.to  | available | $20.70         | $20.70        | low    | 12     |
+| aftercool.to     | available | $64.99         | $64.99        | low    | 9      |
 | agate.to         | available | $20.70         | $20.70        | medium | 5      |
 | ageable.to       | available | $20.70         | $20.70        | low    | 7      |
 | ageing.to        | available | $20.70         | $20.70        | low    | 6      |
-| aglycon.to       | available | $20.70         | $20.70        | low    | 7      |
-| agritourist.to   | available | $64.99         | $64.99        | low    | 11     |
-| alcoholate.to    | available | $20.70         | $20.70        | low    | 10     |
 
 ## What is in the data
 
