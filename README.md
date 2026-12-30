@@ -1,14 +1,14 @@
-# 164,785 Available One-Word .to Domains
+# 165,475 Available One-Word .to Domains
 
-164,785 one-word .to names are free to register today. Cheapest first year $20.70 at Spaceship, renewal $20.70 there. 62 .to sales in the last 12 months, median $305.
+165,475 one-word .to names are free to register today. Cheapest first year $20.70 at Spaceship, renewal $20.70 there. 62 .to sales in the last 12 months, median $305.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 164,785 names at unique.domains/tld/to](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.json) • [.com list (25,489 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (109,414 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,201)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/to-oneword-domains/stargazers)
+**[See all 165,475 names at unique.domains/tld/to](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_to_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/to-oneword-domains/raw/main/to.json) • [.com list (27,911 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (109,997 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,201)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/to-oneword-domains/stargazers)
 
 **How many one-word .to domains are still available?**
 
-164,785 of the 179,025 .to names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+165,475 of the 179,738 .to names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .to domain cost?**
 
